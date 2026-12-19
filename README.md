@@ -165,56 +165,34 @@ This comparison helps identify products that combine demand with margin contribu
 
 ## Key Insights
 The findings below are grouped by the three report pages: Overall Financial Performance, Regional Performance, and Product Performance. The figures are reported as displayed in the analysis and are rounded where shown in abbreviated form.
-1. Overall Financial Performance
-1.1 Overall financial position
+- ### Overall Financial Performance
+1. Overall financial position: The business generated €8.63M in revenue and €2.42M in total margin, with a 28.04% margin rate. Total cost was €6.21M, while total units sold reached 62,139. These figures provide the overall performance baseline for the analysis.
 
-The business generated €8.63M in revenue and €2.42M in total margin, with a 28.04% margin rate. Total cost was €6.21M, while total units sold reached 62,139. These figures provide the overall performance baseline for the analysis.
+2. Performance breakdown by pharmacy type: Urban pharmacies generated the highest revenue at €4.13M, followed by Suburban pharmacies at €3.11M and Rural pharmacies at €1.40M. Urban pharmacies are therefore the largest revenue contributor among the three pharmacy types, while Suburban pharmacies also account for a substantial share of sales.
 
-1.2 Performance breakdown by pharmacy type
+3 Revenue by product category: Prescription products generated the highest revenue at €2.80M. OTC followed at €1.80M, Wellness at €1.71M, Personal Care at €1.45M, and Medical Devices at €872.57K. Prescription products are the leading category by revenue, with the other categories contributing to a diversified sales mix.
 
-Urban pharmacies generated the highest revenue at €4.13M, followed by Suburban pharmacies at €3.11M and Rural pharmacies at €1.40M. Urban pharmacies are therefore the largest revenue contributor among the three pharmacy types, while Suburban pharmacies also account for a substantial share of sales.
+- ### Regional Performance
+1. Top five regions by revenue and margin: Lombardia leads the top-five regional comparison with €507.43K in revenue and €142.61K in margin. Hamburg follows with €478.51K in revenue and €134.18K in margin, while Utrecht records €447.64K in revenue and €124.71K in margin. Wallonia contributes €428.84K in revenue and €120.03K in margin, followed by Bavaria with €422.87K in revenue and €118.35K in margin. Lombardia leads the group in both measures, and the ranking remains consistent across revenue and margin.
 
-1.3 Revenue by product category
+2. Top five cities by revenue and cost: Milan leads the city comparison with €507.43K in revenue and €364.82K in cost. Hamburg follows with €478.51K in revenue and €344.33K in cost, while Utrecht records €447.64K in revenue and €322.93K in cost. Liege contributes €428.84K in revenue and €308.81K in cost, followed by Munich with €422.87K in revenue and €304.52K in cost. Milan leads the listed cities in both revenue and associated cost. Since higher-revenue cities also carry higher costs in this comparison, revenue should be considered alongside cost and margin when evaluating city-level performance.
 
-Prescription products generated the highest revenue at €2.80M. OTC followed at €1.80M, Wellness at €1.71M, Personal Care at €1.45M, and Medical Devices at €872.57K. Prescription products are the leading category by revenue, with the other categories contributing to a diversified sales mix.
-2. Regional Performance
-2.1 Top five regions by revenue and margin
+3. Quantity sold and revenue by country: The country-level analysis shows a positive relationship between quantity sold and revenue: locations with higher quantities sold generally generate higher revenue in the visual. Lombardia records the highest quantity sold at 3,512 units, followed by Hamburg at 3,066 units. This indicates that sales volume is an important contributor to revenue across the locations shown, although volume alone does not explain differences in margin.
 
-Lombardia leads the top-five regional comparison with €507.43K in revenue and €142.61K in margin. Hamburg follows with €478.51K in revenue and €134.18K in margin, while Utrecht records €447.64K in revenue and €124.71K in margin. Wallonia contributes €428.84K in revenue and €120.03K in margin, followed by Bavaria with €422.87K in revenue and €118.35K in margin. Lombardia leads the group in both measures, and the ranking remains consistent across revenue and margin.
+- ### Product Performance
+1. Revenue and margin by product category: Prescription products lead category revenue at €2.80M, followed by OTC at €1.80M, Wellness at €1.71M, Personal Care at €1.45M, and Medical Devices at €872.57K. In terms of margin contribution, Prescription leads with €613.16K, followed by Wellness at €575.12K, OTC at €528.17K, Personal Care at €486.88K, and Medical Devices at €217.82K. Prescription products lead both category revenue and margin. Wellness contributes the second-highest margin, ahead of OTC, despite generating less revenue. This shows why category performance should be assessed using both revenue and margin.
 
-2.2 Top five cities by revenue and cost
+2. Revenue and margin by brand: AntiBioX leads the listed brands with €726.41K in revenue and €169.92K in margin. GlucoSafe follows with €482.89K in revenue and €105.70K in margin, while NeuroMed records €474.94K in revenue and €101.47K in margin. DermRx contributes €403.34K in revenue and €86.14K in margin, and PainLess records €392.99K in revenue with €109.22K in margin. AntiBioX leads in both measures. PainLess is notable because its margin contribution is relatively strong compared with its revenue position in this group. This reinforces the importance of evaluating brands using both measures rather than ranking them by revenue alone.
 
-Milan leads the city comparison with €507.43K in revenue and €364.82K in cost. Hamburg follows with €478.51K in revenue and €344.33K in cost, while Utrecht records €447.64K in revenue and €322.93K in cost. Liege contributes €428.84K in revenue and €308.81K in cost, followed by Munich with €422.87K in revenue and €304.52K in cost. Milan leads the listed cities in both revenue and associated cost. Since higher-revenue cities also carry higher costs in this comparison, revenue should be considered alongside cost and margin when evaluating city-level performance.
+3. Revenue and margin by promotion: Non-promotional sales account for €7.72M in revenue and €2.24M in margin, compared with promotional sales, which generate €911.37K in revenue and €181.57K in margin. Non-promotional sales therefore contribute the larger share of both revenue and margin in the report. The comparison describes the contribution of each group; the totals alone do not establish the incremental or causal effect of promotions. Promotional decisions should therefore be assessed using sales volume, revenue, and margin together.
 
-2.3 Quantity sold and revenue by country
+4. Revenue and margin by store-size band: Medium stores lead with €3.38M in revenue and €1.08M in margin. Large stores generate €3.17M in revenue but contribute €390.22K in margin, while Small stores record €1.63M in revenue and €456.88K in margin. Medium stores lead in both measures. Large stores generate revenue close to Medium stores but contribute a substantially lower total margin. Small stores generate lower revenue than Large stores but a higher total margin contribution. This makes store-size analysis useful for investigating margin efficiency rather than relying on revenue alone.
 
-The country-level analysis shows a positive relationship between quantity sold and revenue: locations with higher quantities sold generally generate higher revenue in the visual. Lombardia records the highest quantity sold at 3,512 units, followed by Hamburg at 3,066 units. This indicates that sales volume is an important contributor to revenue across the locations shown, although volume alone does not explain differences in margin.
-3. Product Performance
-3.1 Revenue and margin by product category
-
-Prescription products lead category revenue at €2.80M, followed by OTC at €1.80M, Wellness at €1.71M, Personal Care at €1.45M, and Medical Devices at €872.57K. In terms of margin contribution, Prescription leads with €613.16K, followed by Wellness at €575.12K, OTC at €528.17K, Personal Care at €486.88K, and Medical Devices at €217.82K. Prescription products lead both category revenue and margin. Wellness contributes the second-highest margin, ahead of OTC, despite generating less revenue. This shows why category performance should be assessed using both revenue and margin.
-
-3.2 Revenue and margin by brand
-
-AntiBioX leads the listed brands with €726.41K in revenue and €169.92K in margin. GlucoSafe follows with €482.89K in revenue and €105.70K in margin, while NeuroMed records €474.94K in revenue and €101.47K in margin. DermRx contributes €403.34K in revenue and €86.14K in margin, and PainLess records €392.99K in revenue with €109.22K in margin. AntiBioX leads in both measures. PainLess is notable because its margin contribution is relatively strong compared with its revenue position in this group. This reinforces the importance of evaluating brands using both measures rather than ranking them by revenue alone.
-
-3.3 Revenue and margin by promotion
-
-Non-promotional sales account for €7.72M in revenue and €2.24M in margin, compared with promotional sales, which generate €911.37K in revenue and €181.57K in margin. Non-promotional sales therefore contribute the larger share of both revenue and margin in the report. The comparison describes the contribution of each group; the totals alone do not establish the incremental or causal effect of promotions. Promotional decisions should therefore be assessed using sales volume, revenue, and margin together.
-
-3.4 Revenue and margin by store-size band
-
-Medium stores lead with €3.38M in revenue and €1.08M in margin. Large stores generate €3.17M in revenue but contribute €390.22K in margin, while Small stores record €1.63M in revenue and €456.88K in margin. Medium stores lead in both measures. Large stores generate revenue close to Medium stores but contribute a substantially lower total margin. Small stores generate lower revenue than Large stores but a higher total margin contribution. This makes store-size analysis useful for investigating margin efficiency rather than relying on revenue alone.
-
-3.5 Product-level revenue and margin rate
-
-At individual product level, AntiBioX ACE Inhibitor 400 mg records the highest revenue at €182,232.59, with a margin rate of 24.87%. DermaSoft Shampoo Repair generates €31,711.86 in revenue and records the highest margin rate at 36.53%.
+5. Product-level revenue and margin rate: At individual product level, AntiBioX ACE Inhibitor 400 mg records the highest revenue at €182,232.59, with a margin rate of 24.87%. DermaSoft Shampoo Repair generates €31,711.86 in revenue and records the highest margin rate at 36.53%.
 
 The comparison illustrates that the highest-revenue product is not necessarily the product with the highest margin rate. Product decisions should consider revenue, margin contribution, and margin rate together.
 
-3.6 Product quantity sold and margin relationship
-
-The product scatter plot uses Total Qty Sold on the X-axis and Total Margin on the Y-axis. It can be interpreted through four relative performance groups:
+6. Product quantity sold and margin relationship: The product scatter plot uses Total Qty Sold on the X-axis and Total Margin on the Y-axis. It can be interpreted through four relative performance groups:
 - High quantity, high margin: Products in this group combine strong sales volume with strong margin contribution. They are important products to monitor for continued availability and performance, products such as: AntiBioX ACE inhibitor 400 mg, Neuromed Antidepressant 100 mg 
 - High quantity, low margin: These products sell in relatively high volumes but contribute comparatively less margin. Review pricing, cost, discounts, and promotional exposure to understand the lower margin contribution, products such as: ColdAway Paracetamol 200 mg, CardioPro Corticisteroid cream 20 mg.
 - Low quantity, high margin: These products sell fewer units but generate relatively strong margin. Assess whether demand can be developed without eroding their margin contribution, products such as: ZenHealth Herbal Tea Active, HerbaLife Probiotic Plus.
@@ -287,8 +265,6 @@ The following recommendations are based on the findings reported in this project
 7. **Monitor performance over time.** Use the month-over-month measures in the report to track changes in revenue, cost, margin, margin rate, and quantity sold. This can help identify whether growth is accompanied by stronger profitability or increasing cost pressure.
 
 ## Limitations
-
-The following limitations should be considered when interpreting the analysis:
 
 - **Reproduction environment**: The raw dataset is included in the repository, but readers will still need Power BI Desktop and the appropriate file paths or source settings to refresh the report successfully.
 - **Descriptive analysis:** The comparisons show patterns and associations in the dataset. They do not, by themselves, establish causation—for example, the promotional comparison does not prove that promotions caused a change in revenue, sales volume, or margin.
