@@ -32,8 +32,6 @@ The analysis highlights differences in performance across pharmacy types, region
 
 The central business message is that sales growth alone does not provide a complete picture of performance. Management needs to assess revenue alongside cost and margin when making decisions about markets, pharmacy segments, products, and promotions.
 
-**Explore the analysis:** [Project Overview](#project-overview) · [Key Insights](#key-insights) · [Recommendations](#recommendations) · [Dashboard Structure](#dashboard-structure)
-
 ## Project Overview
 
 Pharmacy businesses operate in a market where product demand, pricing, operating costs, pharmacy location, and promotional activity all influence financial performance. A product or market may generate substantial revenue without delivering the strongest margin contribution.
